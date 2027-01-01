@@ -1,0 +1,111 @@
+$date
+	Fri Oct 23 00:21:20 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module testbench $end
+$var wire 1 ! out_gate $end
+$var wire 1 " out_df $end
+$var wire 1 # out_beh $end
+$var reg 1 $ I0 $end
+$var reg 1 % I1 $end
+$var reg 1 & S $end
+$scope module mux1 $end
+$var wire 1 $ i0 $end
+$var wire 1 % i1 $end
+$var wire 1 ' out0 $end
+$var wire 1 ( out1 $end
+$var wire 1 ! q $end
+$var wire 1 & s $end
+$var wire 1 ) s_bar $end
+$upscope $end
+$scope module mux2 $end
+$var wire 1 $ i0 $end
+$var wire 1 % i1 $end
+$var wire 1 & s $end
+$var wire 1 " q $end
+$upscope $end
+$scope module mux3 $end
+$var wire 1 $ i0 $end
+$var wire 1 % i1 $end
+$var wire 1 & s $end
+$var reg 1 # q $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+x)
+x(
+x'
+z&
+z%
+z$
+z#
+z"
+x!
+$end
+#2
+x"
+x#
+x%
+x$
+x&
+#4
+1)
+0(
+0&
+#6
+0!
+0'
+0"
+0#
+0%
+0$
+#8
+1%
+#10
+1!
+1'
+1"
+1#
+0%
+1$
+#12
+1%
+#14
+0!
+0'
+0"
+0)
+0#
+0%
+0$
+1&
+#16
+1!
+1(
+1"
+1#
+1%
+#18
+0!
+0(
+0"
+0#
+0%
+1$
+#20
+1!
+1(
+1"
+1#
+1%
+#30

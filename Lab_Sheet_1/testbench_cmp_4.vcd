@@ -1,0 +1,157 @@
+$date
+	Fri Oct 23 13:16:03 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module testbench_cmp_4 $end
+$var wire 1 ! ab_gate $end
+$var wire 1 " ab_df $end
+$var wire 1 # ab_beh $end
+$var wire 1 $ aB_gate $end
+$var wire 1 % aB_df $end
+$var wire 1 & aB_beh $end
+$var wire 1 ' Ab_gate $end
+$var wire 1 ( Ab_df $end
+$var wire 1 ) Ab_beh $end
+$var reg 4 * a [3:0] $end
+$var reg 4 + b [3:0] $end
+$scope module c1 $end
+$var wire 1 ' Ab $end
+$var wire 4 , a [3:0] $end
+$var wire 1 $ aB $end
+$var wire 4 - a_b_not [3:0] $end
+$var wire 4 . a_not [3:0] $end
+$var wire 4 / a_not_b [3:0] $end
+$var wire 1 ! ab $end
+$var wire 4 0 b [3:0] $end
+$var wire 4 1 b_not [3:0] $end
+$var wire 4 2 x [3:0] $end
+$var wire 3 3 x_b [3:1] $end
+$var wire 3 4 x_a [3:1] $end
+$upscope $end
+$scope module c2 $end
+$var wire 4 5 a [3:0] $end
+$var wire 4 6 b [3:0] $end
+$var wire 1 " ab $end
+$var wire 1 % aB $end
+$var wire 1 ( Ab $end
+$upscope $end
+$scope module c3 $end
+$var wire 4 7 a [3:0] $end
+$var wire 4 8 b [3:0] $end
+$var reg 1 ) Ab $end
+$var reg 1 & aB $end
+$var reg 1 # ab $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx 8
+bx 7
+bx 6
+bx 5
+bx 4
+bx 3
+bx 2
+bx 1
+bx 0
+bx /
+bx .
+bx -
+bx ,
+bx +
+bx *
+x)
+x(
+x'
+x&
+x%
+x$
+x#
+x"
+x!
+$end
+#2
+0$
+0'
+b0 3
+1!
+b0 4
+b1111 2
+b1111 1
+b0 /
+b1111 .
+b0 -
+1#
+0&
+0)
+1"
+0(
+0%
+b0 +
+b0 0
+b0 6
+b0 8
+b0 *
+b0 ,
+b0 5
+b0 7
+#4
+1'
+0!
+b100 4
+b1010 2
+b1010 .
+b101 -
+0#
+1)
+0"
+1(
+b101 *
+b101 ,
+b101 5
+b101 7
+#6
+0'
+b0 4
+1$
+b0 2
+b101 1
+b1010 /
+1&
+0)
+0(
+1%
+b1010 +
+b1010 0
+b1010 6
+b1010 8
+#8
+1!
+0$
+b0 -
+b1111 2
+b0 1
+b0 /
+b0 .
+1#
+0&
+1"
+b1111 +
+b1111 0
+b1111 6
+b1111 8
+0(
+0%
+b1111 *
+b1111 ,
+b1111 5
+b1111 7

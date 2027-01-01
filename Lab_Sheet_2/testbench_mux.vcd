@@ -1,0 +1,367 @@
+$date
+	Fri Oct 23 19:47:11 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module testmux_16 $end
+$var wire 1 ! out $end
+$var reg 16 " in [15:0] $end
+$var reg 4 # sel [3:0] $end
+$scope module mux $end
+$var wire 16 $ I [15:0] $end
+$var wire 4 % S [3:0] $end
+$var wire 4 & conn [3:0] $end
+$var wire 1 ! Q $end
+$scope module m1 $end
+$var wire 4 ' I [3:0] $end
+$var wire 1 ( Q $end
+$var wire 2 ) S [1:0] $end
+$var wire 2 * Snot [1:0] $end
+$var wire 4 + conn [3:0] $end
+$upscope $end
+$scope module m2 $end
+$var wire 4 , I [3:0] $end
+$var wire 1 - Q $end
+$var wire 2 . S [1:0] $end
+$var wire 2 / Snot [1:0] $end
+$var wire 4 0 conn [3:0] $end
+$upscope $end
+$scope module m3 $end
+$var wire 4 1 I [3:0] $end
+$var wire 1 2 Q $end
+$var wire 2 3 S [1:0] $end
+$var wire 2 4 Snot [1:0] $end
+$var wire 4 5 conn [3:0] $end
+$upscope $end
+$scope module m4 $end
+$var wire 4 6 I [3:0] $end
+$var wire 1 7 Q $end
+$var wire 2 8 S [1:0] $end
+$var wire 2 9 Snot [1:0] $end
+$var wire 4 : conn [3:0] $end
+$upscope $end
+$scope module m5 $end
+$var wire 4 ; I [3:0] $end
+$var wire 1 ! Q $end
+$var wire 2 < S [1:0] $end
+$var wire 2 = Snot [1:0] $end
+$var wire 4 > conn [3:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1 >
+b11 =
+b0 <
+b1 ;
+b0 :
+b11 9
+b0 8
+07
+b0 6
+b0 5
+b11 4
+b0 3
+02
+b0 1
+b0 0
+b11 /
+b0 .
+0-
+b0 ,
+b1 +
+b11 *
+b0 )
+1(
+b1 '
+b1 &
+b0 %
+b1 $
+b0 #
+b1 "
+1!
+$end
+#3
+b10 +
+b10 *
+b10 /
+b10 4
+b10 9
+b1 )
+b1 .
+b1 3
+b1 8
+b10 '
+b1 #
+b1 %
+b10 "
+b10 $
+#6
+1!
+b1 >
+b1 &
+b1 ;
+1(
+b100 +
+b1 *
+b1 /
+b1 4
+b1 9
+b10 )
+b10 .
+b10 3
+b10 8
+b100 '
+b10 #
+b10 %
+b100 "
+b100 $
+#9
+b1000 +
+b0 *
+b0 /
+b0 4
+b0 9
+b11 )
+b11 .
+b11 3
+b11 8
+b1000 '
+b11 #
+b11 %
+b1000 "
+b1000 $
+#12
+1-
+1!
+b10 &
+b10 ;
+0(
+b1 0
+b10 >
+b0 +
+b11 *
+b11 /
+b11 4
+b11 9
+b10 =
+b0 )
+b0 .
+b0 3
+b0 8
+b1 <
+b0 '
+b1 ,
+b100 #
+b100 %
+b10000 "
+b10000 $
+#15
+b10 0
+b10 *
+b10 /
+b10 4
+b10 9
+b1 )
+b1 .
+b1 3
+b1 8
+b10 ,
+b101 #
+b101 %
+b100000 "
+b100000 $
+#18
+1!
+b10 >
+b10 &
+b10 ;
+1-
+b100 0
+b1 *
+b1 /
+b1 4
+b1 9
+b10 )
+b10 .
+b10 3
+b10 8
+b100 ,
+b110 #
+b110 %
+b1000000 "
+b1000000 $
+#21
+b1000 0
+b0 *
+b0 /
+b0 4
+b0 9
+b11 )
+b11 .
+b11 3
+b11 8
+b1000 ,
+b111 #
+b111 %
+b10000000 "
+b10000000 $
+#24
+12
+b100 &
+b100 ;
+1!
+0-
+b1 5
+b100 >
+b0 0
+b11 *
+b11 /
+b11 4
+b11 9
+b1 =
+b0 )
+b0 .
+b0 3
+b0 8
+b10 <
+b0 ,
+b1 1
+b1000 #
+b1000 %
+b100000000 "
+b100000000 $
+#27
+b10 5
+b10 *
+b10 /
+b10 4
+b10 9
+b1 )
+b1 .
+b1 3
+b1 8
+b10 1
+b1001 #
+b1001 %
+b1000000000 "
+b1000000000 $
+#30
+1!
+b100 >
+b100 &
+b100 ;
+12
+b100 5
+b1 *
+b1 /
+b1 4
+b1 9
+b10 )
+b10 .
+b10 3
+b10 8
+b100 1
+b1010 #
+b1010 %
+b10000000000 "
+b10000000000 $
+#33
+b1000 5
+b0 *
+b0 /
+b0 4
+b0 9
+b11 )
+b11 .
+b11 3
+b11 8
+b1000 1
+b1011 #
+b1011 %
+b100000000000 "
+b100000000000 $
+#36
+17
+1!
+b1000 &
+b1000 ;
+02
+b1 :
+b1000 >
+b0 5
+b11 *
+b11 /
+b11 4
+b11 9
+b0 =
+b0 )
+b0 .
+b0 3
+b0 8
+b11 <
+b0 1
+b1 6
+b1100 #
+b1100 %
+b1000000000000 "
+b1000000000000 $
+#39
+b10 :
+b10 *
+b10 /
+b10 4
+b10 9
+b1 )
+b1 .
+b1 3
+b1 8
+b10 6
+b1101 #
+b1101 %
+b10000000000000 "
+b10000000000000 $
+#42
+1!
+b1000 >
+b1000 &
+b1000 ;
+17
+b100 :
+b1 *
+b1 /
+b1 4
+b1 9
+b10 )
+b10 .
+b10 3
+b10 8
+b100 6
+b1110 #
+b1110 %
+b100000000000000 "
+b100000000000000 $
+#45
+b1000 :
+b0 *
+b0 /
+b0 4
+b0 9
+b11 )
+b11 .
+b11 3
+b11 8
+b1000 6
+b1111 #
+b1111 %
+b1000000000000000 "
+b1000000000000000 $
